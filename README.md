@@ -17,7 +17,7 @@ Estudiante con gran interes en el desarrollo de software, que cuenta con experie
 
 ### Contacto 
 <p>
- <a href="https://www.linkedin.com/in/jasson-valverde-5494b0378/]" target="_blank">
+ <a href="https://www.linkedin.com/in/jasson-vrd/]" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
  
